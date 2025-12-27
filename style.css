@@ -1,0 +1,57 @@
+html,
+body {
+    min-height: 100%;
+    background-color: #58A4B0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+    
+main{
+    background-color: #58A4B0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: center;
+    gap:10px;
+}
+.main {
+    height: 70vh;
+    width:100%;
+    padding: 0px;
+    background-color: #58A4B0;
+    
+}
+
+.game {
+    height: 60vmin;
+   display: flex;
+    justify-content: center;
+    align-items: center; 
+   
+}
+.col-4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.box{
+    height: 18vmin;
+    width: 90%;
+    line-height: 1;
+    border-radius: 10%;
+    border: none;
+    font-size: 2.5rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    color:red;
+    background-color:#A9BCD0;
+}
+.resetbutton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
